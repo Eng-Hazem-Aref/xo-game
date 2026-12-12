@@ -32,6 +32,7 @@ cells.forEach((cell, index) => {
     }
 
     board[index] = currentPlayer;
+    cell.classList.add(currentPlayer.toLowerCase());
     cell.textContent = currentPlayer;
 
     const winningCombination = findWinningCombination();
