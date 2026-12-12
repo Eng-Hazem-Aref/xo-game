@@ -105,3 +105,55 @@ h1 {
   background: #dcfce7;
   border-color: #16a34a;
 }
+
+.scoreboard {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.scoreboard p {
+  margin: 0;
+  padding: 0.5rem 0.25rem;
+  border-radius: 8px;
+  background: #eef2ff;
+  font-size: 0.9rem;
+}
+
+.scoreboard span {
+  display: block;
+  margin-top: 0.25rem;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.reset-scores {
+  margin-left: 0.5rem;
+  padding: 0.75rem 1rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: white;
+  color: #334155;
+  font: inherit;
+  cursor: pointer;
+}
+
+.reset-scores:hover {
+  background: #e2e8f0;
+}
+
+.reset-scores:focus-visible {
+  outline: 3px solid #f59e0b;
+  outline-offset: 3px;
+}
+
+@media (max-width: 360px) {
+  .scoreboard {
+    gap: 0.25rem;
+  }
+
+  .scoreboard p {
+    font-size: 0.8rem;
+  }
+}
