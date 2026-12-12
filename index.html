@@ -10,6 +10,12 @@
 <body>
   <main class="game">
     <h1>XO Game</h1>
+    <section class="scoreboard" aria-label="Scoreboard">
+  <p>X wins: <span id="score-x">0</span></p>
+  <p>O wins: <span id="score-o">0</span></p>
+  <p>Draws: <span id="score-draws">0</span></p>
+</section>
+
     <div class="board" aria-label="Tic-tac-toe board">
   <button class="cell" type="button" aria-label="Cell 1"></button>
   <button class="cell" type="button" aria-label="Cell 2"></button>
@@ -23,6 +29,7 @@
 </div>
 <p class="status" aria-live="polite">Player X's turn</p>
 <button class="restart" type="button">Restart game</button>
+<button class="reset-scores" type="button">Reset scores</button>
   </main>
 </body>
 </html>
