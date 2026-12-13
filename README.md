@@ -4,7 +4,7 @@ A two-player Tic-Tac-Toe game built with HTML, CSS, and JavaScript.
 
 ## Live Demo
 
-[Play the XO Game](https://eng-hazemaref.github.io/xo-game/)
+[Play the XO Game](https://eng-hazem-aref.github.io/xo-game/)
 
 ## Screenshot
 
